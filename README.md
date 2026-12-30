@@ -1,4 +1,6 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Manthan Ghodkhande"></p>
+<p align="center"><img src="assets/manthan_profile_poster_purple.webp" width="100%" alt="Manthan Ghodkhande — Data Science, Machine Learning and AI"></p>
+
+<p align="center"><img src="assets/manthan_profile_photo_purple.webp" width="190" alt="Manthan Ghodkhande profile portrait"></p>
 
 <p align="center"><img src="assets/typing-purple.svg" alt="Aspiring Data Scientist · Machine Learning Enthusiast · Building ML Projects with Python"></p>
 
