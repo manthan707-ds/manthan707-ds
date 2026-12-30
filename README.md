@@ -1,7 +1,5 @@
 <p align="center"><img src="assets/manthan_profile_poster_purple.webp" width="100%" alt="Manthan Ghodkhande — Data Science, Machine Learning and AI"></p>
 
-<p align="center"><img src="assets/manthan_profile_photo_purple.webp" width="190" alt="Manthan Ghodkhande profile portrait"></p>
-
 <p align="center"><img src="assets/typing-purple.svg" alt="Aspiring Data Scientist · Machine Learning Enthusiast · Building ML Projects with Python"></p>
 
 <p align="center">Data Science student turning ideas into practical ML products — currently open to <b>internships and collaborations</b>.</p>
