@@ -50,16 +50,16 @@ Feature Engineering · Hyperparameter Tuning · Power BI dashboards · Deep Lear
 
 <p align="center"><img src="assets/h-projects.svg" width="100%" alt=""></p>
 
-<a href="https://github.com/manthan707-ds/MANTHAN.portfolio"><img src="assets/card-portfolio.svg" width="100%" alt="Manthan Ghodkhande | Portfolio"></a>
+<a href="https://github.com/manthan707-ds/MANTHAN.portfolio"><img src="assets/card-portfolio-purple.svg" width="100%" alt="Manthan Ghodkhande | Portfolio"></a>
 <p align="center"><sub><b>Personal portfolio</b> — Interactive developer portfolio built with React, Three.js and GSAP. · <a href="https://manthan-portfolio-phi.vercel.app/">Live demo</a> · <a href="https://github.com/manthan707-ds/MANTHAN.portfolio">Source code</a></sub></p>
 
-<a href="https://github.com/manthan707-ds/Offercheck-RAG-based"><img src="assets/card-offercheck.svg" width="100%" alt="OfferCheck"></a>
+<a href="https://github.com/manthan707-ds/Offercheck-RAG-based"><img src="assets/card-offercheck-purple.svg" width="100%" alt="OfferCheck"></a>
 <p align="center"><sub><b>OfferCheck</b> — RAG-powered job and internship offer risk checker that retrieves evidence and highlights suspicious phrases. Built with React, TypeScript, Node.js and hybrid retrieval. · <a href="https://offercheck-rag-based.vercel.app">Live demo</a> · <a href="https://github.com/manthan707-ds/Offercheck-RAG-based">Source code</a></sub></p>
 
-<a href="https://github.com/manthan707-ds/RAG-Based-Assistant-"><img src="assets/card-lecture.svg" width="100%" alt="RAG Based Assistant (Lecture Seek)"></a>
+<a href="https://github.com/manthan707-ds/RAG-Based-Assistant-"><img src="assets/card-lecture-purple.svg" width="100%" alt="RAG Based Assistant (Lecture Seek)"></a>
 <p align="center"><sub><b>Lecture Seek</b> — Search lecture topics and jump to matching timestamps in audio or video; currently uses lightweight keyword-based matching. Built with HTML, CSS and JavaScript. · <a href="https://rag-based-assistant-psi.vercel.app/">Live demo</a> · <a href="https://github.com/manthan707-ds/RAG-Based-Assistant-">Source code</a></sub></p>
 
-<a href="https://github.com/manthan707-ds/Judicial-Triage"><img src="assets/card-judicial.svg" width="100%" alt="JudicialTriage"></a>
+<a href="https://github.com/manthan707-ds/Judicial-Triage"><img src="assets/card-judicial-purple.svg" width="100%" alt="JudicialTriage"></a>
 <p align="center"><sub><b>JudicialTriage</b> — Decision-support dashboard that prioritises pending cases and explains urgency signals for human review. Built with React, FastAPI and machine-learning components. · <a href="https://judicial-triage.vercel.app">Live demo</a> · <a href="https://github.com/manthan707-ds/Judicial-Triage">Source code</a></sub></p>
 
 <p align="center"><b>More machine-learning work</b></p>
