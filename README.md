@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" width="100%" alt="Manthan Ghodkhande"></p>
 
-<p align="center"><img src="assets/typing.svg" alt="Aspiring Data Scientist · Machine Learning Enthusiast · Building ML Projects with Python"></p>
+<p align="center"><img src="assets/typing-purple.svg" alt="Aspiring Data Scientist · Machine Learning Enthusiast · Building ML Projects with Python"></p>
 
 <p align="center">Data Science student turning ideas into practical ML products — currently open to <b>internships and collaborations</b>.</p>
 
